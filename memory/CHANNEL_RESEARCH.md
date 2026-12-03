@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-03 — §128 resume winners, naya hunt nahi (live channel check).
+**Last updated:** 2026-12-03 — §128 live cabinet: free 0.63, refill 33 from search 36+37.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4163,9 +4163,23 @@ User: chat + web research + har data Git pe rahe taaki naya Cursor ID + git conn
 
 **Git pe nahi:** 2FA password, cookies, API keys, wallet seeds. Ads phone `+447436763940` ops field ke tor pe handoff mein hai.
 
-## 128) 2026-12-03 — wapas ads: RESUME winners. Naya hunt is round nahi.
+## 128) 2026-12-03 — cabinet live. Resume, lekin free TON nahi.
 
-Cabinet live login abhi nahi (25 Nov confirm-access expire). Spend numbers Nov 23 §126 ke baad **stale**. Channel health aaj `t.me/s` se live.
+Login `ads.telegram.org` account **Rohan Singh**. Header budget **0.63 TON**. Naya hunt nahi. Pack 19–24 / 29–32 / 35 on nahi. CPM/text edit nahi.
+
+| ad | status | left | views | clicks | actions | CPM |
+|---|---|---|---|---|---|---|
+| 33 users | **Active** | **0.2615** | 53,826 | 1,714 | **308** | 1.50 |
+| 28 holders | **Active** | **1.875** | 21,027 | 1,434 | **224** | 5.00 |
+| 38 link diwa | Stopped | 0 | 8,401 | 389 | 65 | 5.00 |
+| 40 ddpay | Stopped | 0 | 2,401 | 87 | 11 | 5.00 |
+| 37 search escrow | Active | 2.877 | 82 | 3 | **0** | 1.50 |
+| 36 search bulk | Active | 2.8395 | 107 | 12 | **2** | 1.50 |
+| 34 search sell | Active | 0.609 | 1,594 | 147 | 13 | 1.50 |
+
+**Plan:** 0.63 se naya load nahi. Search **36+37** (~5.72 TON, 2 joins) wapas account, phir `incrAdBudget` pehle **33** (khatam hone wala, 308 joins), phir **28**. **38** chhota baad mein. **40** abhi nahi. **34** abhi mat chhedo.
+
+Channel health same turn: `linkxwalletnow` post 3 Dec, `atgofficiale` 2 Dec, link+diwa zinda, `xwallet7` recruit = naya ad nahi, `xwalletcorporate` 27 Oct = SKIP.
 
 | handle | aaj | faisla |
 |---|---|---|
@@ -4176,9 +4190,5 @@ Cabinet live login abhi nahi (25 Nov confirm-access expire). Spend numbers Nov 2
 | `ddpay9999` | USDT-deposit push, views ~1.6k–3k | Ad **40** sirf chhota, CPA 1.14 |
 | `xwallet7` | 1Pay / commission recruit, invite links | **naya ad nahi** |
 | `xwalletcorporate` | last post **27 Oct** | SKIP |
-
-**Is round:** naya shortlist mat banao. Pack 19/20/21/22/23/24/29/30/31/32/35 on mat karo. CPM/text edit mat. Budget sirf `incrAdBudget`.
-
-**Jab TON aaye (example ~60, last load jaisa):** Ad **33** sabse bada (CPA ~0.25) → Ad **28** quality xWallet → Ad **38** chhota → Ad **40** optional chhota. Spare 0.63 Nov 23 ke baad; live left cabinet login ke bina mat assume karo.
 
 Rate (naya ad banega tab): `safepathdeals` latest preview UPI **119** / Bank **116**. Active ads rate ke liye edit mat.

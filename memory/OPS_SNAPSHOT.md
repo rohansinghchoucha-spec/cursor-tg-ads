@@ -1,11 +1,11 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** cabinet numbers still 2026-11-23 10:55 IST (login not live on 2026-12-03). Channel health rechecked 2026-12-03 — see §128.  
-**Decision 2026-12-03:** RESUME 33 → 28 → 38. Ad 40 small only. No new hunt. No old-pack restart.
+**As of:** 2026-12-03 live cabinet (Rohan Singh). Header budget **0.63 TON**.  
+**Decision:** do not hunt. Reclaim search 36+37, then refill 33 first, then 28. 38 later small. 40 off. See §128.
 
 ## Unallocated
 
-After §125–126: **~0.63 TON** spare.
+Live 2026-12-03: **0.63 TON**. Usable parked budget is search 36 (**2.8395**) + 37 (**2.877**), almost no joins. Ad 33 left **0.2615**. Ad 28 left **1.875**.
 
 ## Active stack (intended)
 

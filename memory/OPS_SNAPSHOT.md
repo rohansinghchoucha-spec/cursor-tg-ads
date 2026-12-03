@@ -1,7 +1,7 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-11-23 10:55 IST (last live load). Re-check live before next spend.  
-**Source:** §125–§126 in `CHANNEL_RESEARCH.md`
+**As of:** cabinet numbers still 2026-11-23 10:55 IST (login not live on 2026-12-03). Channel health rechecked 2026-12-03 — see §128.  
+**Decision 2026-12-03:** RESUME 33 → 28 → 38. Ad 40 small only. No new hunt. No old-pack restart.
 
 ## Unallocated
 

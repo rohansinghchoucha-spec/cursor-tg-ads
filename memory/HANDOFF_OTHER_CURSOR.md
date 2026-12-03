@@ -1,6 +1,6 @@
 # Handoff — dusre Cursor ID / Pro pe yahi kaam continue
 
-**Updated:** 2026-11-25 21:10 IST  
+**Updated:** 2026-12-03 — §128: resume winners, naya hunt nahi.  
 **Source chat:** Cloud Agent `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789`  
 **URL (sirf us account pe):** https://cursor.com/agents/bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789  
 **Owner email (purana Cursor):** `rohansinghchoucha@gmail.com`  

@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-11-25 21:10 IST — §127 full git handoff refresh (transcript + restore pack).
+**Last updated:** 2026-12-03 — §128 resume winners, naya hunt nahi (live channel check).
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4162,3 +4162,23 @@ User: chat + web research + har data Git pe rahe taaki naya Cursor ID + git conn
 - `memory/SECRETS.TEMPLATE.env` — key **names** only (values = `local/` / password manager)
 
 **Git pe nahi:** 2FA password, cookies, API keys, wallet seeds. Ads phone `+447436763940` ops field ke tor pe handoff mein hai.
+
+## 128) 2026-12-03 — wapas ads: RESUME winners. Naya hunt is round nahi.
+
+Cabinet live login abhi nahi (25 Nov confirm-access expire). Spend numbers Nov 23 §126 ke baad **stale**. Channel health aaj `t.me/s` se live.
+
+| handle | aaj | faisla |
+|---|---|---|
+| `linkxwalletnow` | post **3 Dec 06:01 UTC**, USDT recharge / xCoins | Ad **28** ka core — resume |
+| `atgofficiale` | post **2 Dec**, INR orders + commission | Ad **28** saath — resume |
+| `linkpay8` | token-sell / UPI posts, views ~5k–25k | Ad **38** — chhota resume |
+| `diwapay` | 2 Dec reward wapas, views ~5k–9k | Ad **38** — chhota resume |
+| `ddpay9999` | USDT-deposit push, views ~1.6k–3k | Ad **40** sirf chhota, CPA 1.14 |
+| `xwallet7` | 1Pay / commission recruit, invite links | **naya ad nahi** |
+| `xwalletcorporate` | last post **27 Oct** | SKIP |
+
+**Is round:** naya shortlist mat banao. Pack 19/20/21/22/23/24/29/30/31/32/35 on mat karo. CPM/text edit mat. Budget sirf `incrAdBudget`.
+
+**Jab TON aaye (example ~60, last load jaisa):** Ad **33** sabse bada (CPA ~0.25) → Ad **28** quality xWallet → Ad **38** chhota → Ad **40** optional chhota. Spare 0.63 Nov 23 ke baad; live left cabinet login ke bina mat assume karo.
+
+Rate (naya ad banega tab): `safepathdeals` latest preview UPI **119** / Bank **116**. Active ads rate ke liye edit mat.

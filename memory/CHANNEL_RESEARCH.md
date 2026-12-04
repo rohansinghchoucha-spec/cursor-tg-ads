@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-04 — §129 holder map + one cheap USDT ads pull.
+**Last updated:** 2026-12-04 — §130 every ad channel live-checked. Ad 33 now empty.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4207,3 +4207,17 @@ Ek public call `telemetr.com/api/v1/ads?q=USDT&geo=IN&limit=15` (4 Dec). Placeme
 | `gepayfamily` | 1.69k | 1 Dec, bonus + team reward | worker recruit, naya class nahi |
 | `fastpayind` | 65 | 4 Dec, ₹150 order | SKIP, chhota |
 | `superpaycs1` | preview khali | — | SKIP |
+
+## 130) 2026-12-04 ~14:25 IST — har ad ke channels live. Ad 33 ab khali.
+
+Cabinet session zinda thi. Header **0.63**. Ad **33** ab **Stopped, left 0**, spent 81, **308** joins, CPA **0.26**. Ad **28** Active, left **1.14**, spent 105.86, **226** joins, CPA **0.47**. Search 36 left 2.83 / 37 left 2.87 ab bhi.
+
+**Ab chalao:** 36+37 wapas, phir **33** refill (targets edit mat — review). **28** chalne do. **38** baad mein chhota. **40** aur packs 19/20/21/22/23/31/32 mat on.
+
+**33 ke andar aaj theek:** `linkxwalletnow` 37.8k / med 1910, `atgofficiale` 5.8k / 684, `acpayschannel` 18.1k / 3900 (USDT posts). **33 ke andar mat maano fresh:** `pay98pay` last 10 Nov, `ATGpay_iop` last 22 Nov, `zkpay108` last 29 Nov, `MeteorpayEliteChannel00011` ab assistant hiring ₹150/day.
+
+**28 clean:** sirf linkx + ATG, dono aaj.
+
+**38 baad mein:** `Linkpay8` 36.7k / med 16500 aaj-kal, `diwapay` 82.7k / 6730 aaj. CPA 0.65.
+
+**Mat on, live confirm:** Ad 20 `Alexpay_Channel` May / 0 views, `UpayWalle_Mahagames` May, `wiseway_payment` ab Pakistan Raast. Ad 19 `loots_pay` football hijack, `base_pay` 2 members, `txtpayz` loot, `KUNAL_LOOTS` story rename. Ad 22 Mobius med 81, `Ez_india` 21 Sep, `Jaypay_8` 10 Nov. Ad 23 sirf 3 joins / 40 TON. Ad 21 agent handles khali ya galat geo. `linkpay888jack` official LinkPay nahi.

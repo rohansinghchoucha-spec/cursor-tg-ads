@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-04 — §131 final holder set. Ad 33 as-is mat bharo. Repeat + dead.
+**Last updated:** 2026-12-04 — §132 LinkPay + family + who buys ads. Select list same.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4246,3 +4246,26 @@ User ne cabinet screenshot bheja (15:01). Numbers §130 se match. Holders left s
 - Ad **33 mat on** karo. 7 mein se 2 pehle se 28 pe hain. Baaki `pay98pay`, `ATGpay_iop`, `zkpay108` thande, Meteor ab hiring.
 - Link/Diwa/DDpay is holder-only list mein nahi. Woh order-worker hain, 500+ badge nahi.
 - Search 36+37 ka parked ~5.7 TON 33 pe mat daalo. Holder ad **28** pe daalo, kyunki wahi clean 2 hain. Naya 3-channel ad alag TON pe, review ke baad.
+
+## 132) 2026-12-04 — LinkPay, family, kaun ads kharidta hai. Select list same.
+
+`linkpay8` live: 36.7k / med **16600** / 2 Dec, Paytm token sell. Category = china-pay **order worker**. USDT deposit bhi lete hain (public guide ~₹111) lekin badge 10k–60k wala holder nahi. Ad 38 CPA 0.65. **Theek crowd, final 5 se better nahi.** `linkpay888jack` nakli. 999pay clones naam LinkPay rakhte hain.
+
+Family live, select se better koi nahi:
+
+| handle | size | faisla |
+|---|---|---|
+| `atg1pay` | 58, aaj, ATG jaisa copy, khud ads | bahut chhota |
+| `atgpayyofficial` | 671 / med 96, 8 Nov, 1k–20k USDT bonus | patla |
+| `acpay00001` | 2.1k / med 579, 16 Nov, “I need USDT”, gateway/gaming/stock | alag fund desk, ACPay app se chhota |
+| `xwalletme88` | 270 | same copy, chhota |
+
+**Kaun ads chala raha (India archive, placement list free mein nahi, `placementCount` 0):**
+
+- `atgofficiale` khud ko bechta hai, Nov–Dec, orders 30x. Kis channel pe dikhaya, list nahi mili.
+- `bhaartpay` khud ko bechta hai, USDT→eRupee, rate 110–112, last 2 Dec.
+- `xwallet7` affiliate khud ko bechta hai, game partner, rate 120. `linkxwalletnow` is feed mein buyer nahi.
+- `atg1pay` aaj khud ko bech raha hai, 58 log.
+- LinkPay, ACPay official, TF Exchange: is archive mein buyer nahi mile.
+
+Web pe bada naya community nahi. Official ghar wahi `linkxwalletnow` aur `linkpay8`. Select list change nahi.

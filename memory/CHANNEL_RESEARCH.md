@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-03 — §128 live cabinet: free 0.63, refill 33 from search 36+37.
+**Last updated:** 2026-12-04 — §129 holder map + one cheap USDT ads pull.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4192,3 +4192,18 @@ Channel health same turn: `linkxwalletnow` post 3 Dec, `atgofficiale` 2 Dec, lin
 | `xwalletcorporate` | last post **27 Oct** | SKIP |
 
 Rate (naya ad banega tab): `safepathdeals` latest preview UPI **119** / Bank **116**. Active ads rate ke liye edit mat.
+
+## 129) 2026-12-04 — holder map + ek sasta USDT pull. Naya ad nahi.
+
+Ek public call `telemetr.com/api/v1/ads?q=USDT&geo=IN&limit=15` (4 Dec). Placement list free payload mein nahi (`placementCount` 0). Chrome / Pro nahi chalaya.
+
+**Best khud kahan ads laga rahe:** `linkxwalletnow` is pull mein buyer nahi. `atgofficiale` **khud** advertise kar raha hai, CTA = apna channel, copy rate 110 / 4.5%. `xwallet7` bhi khud ko bech raha hai (affiliate, hamara winner nahi). Oct lock ab bhi: Mobius inhi desks pe kharidta tha; free API unki placement list nahi deti.
+
+**Aaj ke naye dest, live `t.me/s`, ad mein nahi:**
+
+| handle | size | post | faisla |
+|---|---|---|---|
+| `propay_1688` | 6.32k | 4 Dec, deposit rate 112, top up USDT | WATCH. Creative cloak-suspect. Views median nahi. Pack mein mat daalo |
+| `gepayfamily` | 1.69k | 1 Dec, bonus + team reward | worker recruit, naya class nahi |
+| `fastpayind` | 65 | 4 Dec, ₹150 order | SKIP, chhota |
+| `superpaycs1` | preview khali | — | SKIP |

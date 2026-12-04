@@ -1,11 +1,11 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-11-23 10:55 IST (last live load). Re-check live before next spend.  
-**Source:** §125–§126 in `CHANNEL_RESEARCH.md`
+**As of:** 2026-12-04 ~17:10 IST. Header **25.63 TON**.  
+**Done:** Ad 28 +20, left 21.07, Active. New ad 41 In Review, 5 TON, ACPay + TF Exchange + Bhaarat Pay, UPI 119 / Bank 115. Search 36/37 still Active, not withdrawn. See §135.
 
 ## Unallocated
 
-After §125–126: **~0.63 TON** spare.
+Live 2026-12-04: **0.63 TON**. Parked: search 36 **2.83** + 37 **2.87**. Ad 33 **Stopped, left 0**. Ad 28 **Active, left 1.14**.
 
 ## Active stack (intended)
 

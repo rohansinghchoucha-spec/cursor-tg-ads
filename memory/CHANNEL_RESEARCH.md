@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-04 — §132 LinkPay + family + who buys ads. Select list same.
+**Last updated:** 2026-12-04 — §133 new holder hunt. xWallet/ATG se better nahi mila.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4269,3 +4269,21 @@ Family live, select se better koi nahi:
 - LinkPay, ACPay official, TF Exchange: is archive mein buyer nahi mile.
 
 Web pe bada naya community nahi. Official ghar wahi `linkxwalletnow` aur `linkpay8`. Select list change nahi.
+
+## 133) 2026-12-04 — 500–5000 aur usse upar, naya hunt. Lock se better nahi.
+
+Public ads + catalog. Live `t.me/s`. xWallet/ATG lock.
+
+| handle | aaj | band | faisla |
+|---|---|---|---|
+| `tamilp2pusdt` | 2.9k / med 247, **aaj** $1000 aur $1500 sale | 500–1500, asli log | Patla. Ad tez nahi chalegi. Lock se better nahi. Baad mein chhota test ho sakta hai |
+| `novapay21` | 2.8k / med 1360, aaj, USDT 112 | app recharge | ACPay se chhota |
+| `propay_1688` | 6.3k / med 1300, aaj, deposit 112 | app recharge | Pehle WATCH, cloak. ACPay se better nahi |
+| `glpay21` | 2.0k / med 345, aaj, har order ₹6 | chhota order | Holder nahi |
+| `usdt_market_trustpay` | 14.7k / med 2970, 1 Dec | warning post: withdrawal proof mat maano | Mat lagao |
+| `horespay` | preview band | — | Ads pe dikha, dekh nahi sake |
+| `meteorpayofficialchannel4444` | maintenance, kaam mat karo | — | Skip |
+| `rhinopaymentchannel666666` | Sept se band likha hai | — | Skip |
+| `offer_xc` | 315 log | rswallet | Skip |
+
+**Naya better channel nahi.** Select list same.

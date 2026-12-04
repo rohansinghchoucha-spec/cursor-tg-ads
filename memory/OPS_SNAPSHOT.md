@@ -1,7 +1,7 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-04 ~14:25 IST live cabinet (Rohan Singh). Header budget **0.63 TON**.  
-**Decision:** do not refill Ad 33 (repeats ad 28 plus stale channels). Leave Ad 28 running. Parked search 36+37 goes to Ad 28. New ad only as 3 holders: acpayschannel, TF_Exchange, bhaartpay. See §131.
+**As of:** 2026-12-04 ~17:10 IST. Header **25.63 TON**.  
+**Done:** Ad 28 +20, left 21.07, Active. New ad 41 In Review, 5 TON, ACPay + TF Exchange + Bhaarat Pay, UPI 119 / Bank 115. Search 36/37 still Active, not withdrawn. See §135.
 
 ## Unallocated
 

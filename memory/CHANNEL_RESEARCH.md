@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-04 — §133 new holder hunt. xWallet/ATG se better nahi mila.
+**Last updated:** 2026-12-04 — §134 state groups saved. Ads unpe nahi. Rate UPI 119 / Bank 115.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4287,3 +4287,28 @@ Public ads + catalog. Live `t.me/s`. xWallet/ATG lock.
 | `offer_xc` | 315 log | rswallet | Skip |
 
 **Naya better channel nahi.** Select list same.
+
+## 134) 2026-12-04 — state groups SAVE. Ad inpe nahi.
+
+Telegram Ads group pe nahi chalti. Sirf yaad.
+
+| naam | handle | kya hai |
+|---|---|---|
+| Delhi NCR USDT seller buyer | `delhincrhonestusdtsellerbuyer` | group, preview nahi, ~5300, active traders |
+| India buy and sell | `Indiabuyandsellgroup` | group, preview nahi |
+| P2P face to face | `p2p_f2f` | preview nahi |
+| Crypto India United | `CryptoIndiaUnited` | public page May 2025 se thanda. Asli OTC group ke andar hai. Reddit isko escrow wala maanta hai |
+| Bihar USDT traders | public group, handle is dump mein nahi | ~2800 |
+| Bangalore sellers | `usdtsellersindia` | channel, last April 2026, rate ₹86, thanda |
+
+Gujarat, Punjab, Kerala, Mumbai ka ad-usable channel nahi mila.
+
+**Rate ab, nayi ad ke liye:** `safepathdeals` 4 Dec 06:17 UTC, `nexadeskrates` se naya. UPI **119** / Bank **115**. Active ad 28 ka text mat chhedo.
+
+## 135) 2026-12-04 ~17:10 IST — resume + nayi ad. Groups ad mein nahi.
+
+Header pehle **50.63** (naya credit). Search 36/37 Active hone ki wajah se budget wapas nahi aata. Unhe chheda nahi.
+
+- Ad **28** quality holders: +20. Left **21.07**. Active. Text/CPM same.
+- Nayi ad **41** `holders acpay tf bhaarat`: **In Review**, 5 TON, CPM 5, 1 view/day. Channels sirf `acpayschannel`, `TF_Exchange`, `bhaartpay`. Text `UPI ₹119 · Bank ₹115`. Dest `t.me/safepathdeals`. Picture off, ad 28 jaisa.
+- Header baad mein **25.63**.

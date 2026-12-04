@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-04 — §130 every ad channel live-checked. Ad 33 now empty.
+**Last updated:** 2026-12-04 — §131 final holder set. Ad 33 as-is mat bharo. Repeat + dead.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4221,3 +4221,28 @@ Cabinet session zinda thi. Header **0.63**. Ad **33** ab **Stopped, left 0**, sp
 **38 baad mein:** `Linkpay8` 36.7k / med 16500 aaj-kal, `diwapay` 82.7k / 6730 aaj. CPA 0.65.
 
 **Mat on, live confirm:** Ad 20 `Alexpay_Channel` May / 0 views, `UpayWalle_Mahagames` May, `wiseway_payment` ab Pakistan Raast. Ad 19 `loots_pay` football hijack, `base_pay` 2 members, `txtpayz` loot, `KUNAL_LOOTS` story rename. Ad 22 Mobius med 81, `Ez_india` 21 Sep, `Jaypay_8` 10 Nov. Ad 23 sirf 3 joins / 40 TON. Ad 21 agent handles khali ya galat geo. `linkpay888jack` official LinkPay nahi.
+
+## 131) 2026-12-04 — user screenshot. Ad 33 as-is MAT bharo. Repeat + dead.
+
+User ne cabinet screenshot bheja (15:01). Numbers §130 se match. Holders left screenshot pe **1.09** (subah 1.14 tha, chal raha hai). Rule yaad: ek ad mein 8–25 channels mat, dead paisa khaate hain. Same channel do ads mein mat.
+
+**Repeat jo paisa do baar khata:**
+
+| handle | kin ads mein |
+|---|---|
+| `linkxwalletnow` | **28** (Active) + 33 + 20 |
+| `atgofficiale` | **28** (Active) + 33 + 23 |
+| `Linkpay8` + `diwapay` | 38 + 20 |
+| `DDpay9999` | 40 + 22 |
+| `acpayschannel` | 33 + 30 |
+| `MeteorpayEliteChannel00011` | 33 + 30 + 22 |
+| `TF_Exchange` | 29 + 24 |
+| `bhaartpay` | 29 + 23 |
+
+**Final, sirf real holder, koi repeat nahi:**
+
+- Chalta rehne do: Ad **28** = `linkxwalletnow` + `atgofficiale`. Dono aaj live. Inhe nayi ad mein mat daalo.
+- Naya chhota ad tab, jab TON ho, **3 channel, zero overlap:** `acpayschannel` (18.1k / med 3900, aaj USDT recharge), `TF_Exchange` (aaj CDM $101–$1000 rate board), `bhaartpay` (₹50k–₹1L sellers, views patle 774).
+- Ad **33 mat on** karo. 7 mein se 2 pehle se 28 pe hain. Baaki `pay98pay`, `ATGpay_iop`, `zkpay108` thande, Meteor ab hiring.
+- Link/Diwa/DDpay is holder-only list mein nahi. Woh order-worker hain, 500+ badge nahi.
+- Search 36+37 ka parked ~5.7 TON 33 pe mat daalo. Holder ad **28** pe daalo, kyunki wahi clean 2 hain. Naya 3-channel ad alag TON pe, review ke baad.

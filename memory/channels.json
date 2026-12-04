@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-03",
-  "next_spend": "2026-12-04 cabinet: free 0.63. Ad 33 Stopped left 0, CPA 0.26, 308 joins. Ad 28 Active left 1.14, CPA 0.47. Reclaim search 36+37 into 33. Do not edit 33 targets. Leave 28 running. See §130.",
+  "next_spend": "2026-12-04 corrected: do not refill ad 33 (linkx+ATG already in active ad 28; other 33 channels stale or hiring). Keep ad 28. Move search 36+37 into 28. New ad only acpayschannel + TF_Exchange + bhaartpay. See §131.",
   "hunt_2026_12_04": "One public USDT IN pull. atgofficiale advertises itself. linkxwalletnow not a buyer. New dests propay_1688 WATCH, gepayfamily/fastpayind/superpaycs1 skip. See §129.",
   "brand": "Nexa Desk Pay",
   "destination": "t.me/safepathdeals",

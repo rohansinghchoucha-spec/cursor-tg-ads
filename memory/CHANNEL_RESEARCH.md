@@ -4312,3 +4312,21 @@ Header pehle **50.63** (naya credit). Search 36/37 Active hone ki wajah se budge
 - Ad **28** quality holders: +20. Left **21.07**. Active. Text/CPM same.
 - Nayi ad **41** `holders acpay tf bhaarat`: **In Review**, 5 TON, CPM 5, 1 view/day. Channels sirf `acpayschannel`, `TF_Exchange`, `bhaartpay`. Text `UPI ₹119 · Bank ₹115`. Dest `t.me/safepathdeals`. Picture off, ad 28 jaisa.
 - Header baad mein **25.63**.
+
+## 136) 2026-12-06 — top 5 join ads ke saare channels, aaj ka live check.
+
+Lifetime spend ~**627 TON**, joins ~**1460**. Top 5 ads = is spend ka bada hissa aur joins ka ~80%.
+
+| ad | joins | spent | aaj |
+|---|---|---|---|
+| 20 `8 new china pay` | 334 | 93 | Band |
+| 33 `users india apps` | 308 | 81 | Band |
+| 28 `quality holders` | 230 | 107 | Chal rahi |
+| 22 `china apps 10` | 143 | 75 | Band |
+| 19 `8 channel testing` | 131 | 40 | Band |
+
+Aaj bhi padhne layak, aur pehle se kisi chal rahi ad mein: `linkxwalletnow` (37.9k / med 1930, aaj USDT rate), `atgofficiale` (aaj orders, med 334), `Linkpay8` (med 17200, 2 Dec token), `diwapay` (med 6200, aaj orders), `acpayschannel` (med 4210, kal commission).
+
+Aaj reject, inhi top ads ke andar: Alexpay dead May, Upay dead May, Showpay preview khali, Wiseway ab UPI-operator/Raast recruit, Meteor hiring, 98Pay 10 Nov se thanda, ATG PAY 22 Nov sirf invite link, EZPay Sep se thanda, Jaypay 10 Nov, UUPay Jan se thanda, WingsAPP Sep se LetPay pe shift, TXT Pay signup-loot, Binance P2P aur SkyPay preview band, Kunal story channel, Loots Pay football, base_pay 2 log. Mobius aaj USDT 108 bolta hai lekin med views 77 aur 30. ZKPay 29 Nov, med 3300, aaj post nahi. DDpay kal orders, med 2590, akela CPA pehle 1.09.
+
+**Naya pack in 27 mein se nahi banta.** Jo best aaj zinda hai woh ad 28, 38, aur 41 mein already hai.

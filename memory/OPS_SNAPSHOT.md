@@ -1,7 +1,8 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-06 ~12:20 IST. Header **13.63 TON**. CPM was not cut. Channel ads still **5.00**.  
-**Live:** Ad 28 Active, left 20.17, joins 230 (about +4 since the +20). Ad 41 Active, spent 1.49, joins 2, left 3.51. Ad 38 link+diwa turned back on with +12, left 12.00, CPM 5, text untouched. Ad 33 stays Stopped.  
+**As of:** 2026-12-06 ~13:00 IST. Header **31.63 TON** (about 30 TON credit landed before this move, then 12 went into the three resumed ads).  
+**CPM 6, still Active, no review:** ad 28 left 20.17, ad 38 left 11.95, ad 41 left 3.45. Search ads stayed 1.50.  
+**Resumed at old CPM, +4 each:** ad 20 `8 new china pay` CPM 5, ad 33 `users india apps` CPM 1.50, ad 22 `china apps 10` CPM 5. Ad 19 testing stays Stopped.  
 **Rate on channel 5 Dec:** UPI 120 / Bank 118. Ad text still older. Text edit would send the ad to review, so it was left.
 
 ## Unallocated

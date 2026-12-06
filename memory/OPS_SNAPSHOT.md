@@ -31,7 +31,7 @@ Live 2026-12-04: **0.63 TON**. Parked: search 36 **2.83** + 37 **2.87**. Ad 33 *
 
 ## Rules locked
 
-- Budget = `incrAdBudget` only; CPM/text edit = Review risk
+- Budget = `incrAdBudget` only. Text, picture, or channel edit sends the ad to review. CPM change does not.
 - `views_per_user` = **1** (daily), 2+ waste
 - Destination: `t.me/safepathdeals`
 - Support: `@BussinessMen0` / `@nexadeskrates`

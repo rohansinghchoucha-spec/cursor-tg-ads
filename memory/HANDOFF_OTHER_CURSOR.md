@@ -97,7 +97,7 @@ Credit **+60 TON** 23 Nov. Loaded **60** into winners + later **+4** china from 
 13, 19 loot, 20 (dead mix), 21 accounts, 22/23/24 wave packs, 29 quality sellers, 30 bulk (mehnga vs users), 31 bulk try 4, 35 search apps.  
 Search 36/37 weak. Rate beat **32** naya paisa mat.
 
-CPM/text **edit mat** (Review pe chala jata hai). Budget add = `incrAdBudget` only.
+Text, picture, ya channel edit = review. CPM badhane se review nahi hota. Budget add = `incrAdBudget` only.
 
 Working CPMs: search **1.50** · channel **5.00** · rate/bulk **7.00** — active CPM mat badlo/ghatana.
 

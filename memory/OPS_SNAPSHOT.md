@@ -1,8 +1,7 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-06 ~13:00 IST. Header **31.63 TON** (about 30 TON credit landed before this move, then 12 went into the three resumed ads).  
-**CPM 6, still Active, no review:** ad 28 left 20.17, ad 38 left 11.95, ad 41 left 3.45. Search ads stayed 1.50.  
-**Resumed at old CPM, +4 each:** ad 20 `8 new china pay` CPM 5, ad 33 `users india apps` CPM 1.50, ad 22 `china apps 10` CPM 5. Ad 19 testing stays Stopped.  
+**As of:** 2026-12-07 ~17:45 IST. Header **31.63 TON**.  
+**Since 6 Dec afternoon:** ad 28 spent 0.64, +1 join, left 19.53 (channels tired). Ad 41 +6 joins, left 1.10. Ad 38 +5 joins, left 10.29. Ad 20 +7 joins, left 2.76. Ad 33 +4 joins on 3 TON, left 0.97. Ad 22 +2 joins, left 3.74. No new channel pack.  
 **Rate on channel 5 Dec:** UPI 120 / Bank 118. Ad text still older. Text edit would send the ad to review, so it was left.
 
 ## Unallocated

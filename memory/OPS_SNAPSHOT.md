@@ -1,6 +1,7 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-07 ~17:45 IST. Header **31.63 TON**.  
+**As of:** 2026-12-07 ~18:05 IST. Header **31.63 TON**.  
+**Test:** ad 28 `quality holders` CPM **8.00**, still Active (no review). Other ads left at their CPM. Compare tomorrow's views with the ~120/day at CPM 5–6.  
 **Since 6 Dec afternoon:** ad 28 spent 0.64, +1 join, left 19.53 (channels tired). Ad 41 +6 joins, left 1.10. Ad 38 +5 joins, left 10.29. Ad 20 +7 joins, left 2.76. Ad 33 +4 joins on 3 TON, left 0.97. Ad 22 +2 joins, left 3.74. No new channel pack.  
 **Rate on channel 5 Dec:** UPI 120 / Bank 118. Ad text still older. Text edit would send the ad to review, so it was left.
 

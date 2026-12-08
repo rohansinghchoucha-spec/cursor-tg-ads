@@ -4348,4 +4348,16 @@ Aaj reject, inhi top ads ke andar: Alexpay dead May, Upay dead May, Showpay prev
 
 **Naya ad-worthy holder channel aaj nahi mila.** Log groups mein baithe hain. Public channel ya to fake members hai, ya 1000 se chhota, ya app-worker.
 
-**8 Dec shaam:** Cabinet new-ad form mein Target Users khula hai (country, city, language, topic, channel audiences). Placement channel message, feed, video banner, bot banner. Group ka alag target nahi. Ad 33 `users india apps` yahi Users target thi: India + xWallet, ACPay, Meteor, ATG, 98Pay, ATG PAY, ZKpay ke followers. Ab Stopped, budget 0. Group pin nahi. `USDTP2PUSDTBUYSELLALLPAYMENTMET` 6146, aaj active, fraud spam, mat lagao. X live search is machine se nahi khula.
+**8 Dec raat:** Channel ke alawa jo targeting chali:
+
+| ad | target | spent | joins | ek join | faisla |
+|---|---|---|---|---|---|
+| 33 users india apps | Users: India + 7 channel followers | 85 | 316 | 0.27 | Sabse sasta. +6 TON, Active |
+| 34 search sell | 10 search queries | 2.67 | 15 | 0.18 | Chhota sample, sasta. +4 TON, Active |
+| 36 search bulk inr | 10 queries | 0.20 | 2 | 0.10 | Bahut chhota. Pehle se Active, paisa nahi badhaya |
+| 35 search apps | 10 queries | 3.00 | 4 | 0.75 | Resume nahi |
+| 37 search escrow | 10 queries | 0.14 | 0 | — | Resume nahi |
+
+Naya Users ad aaj nahi bani. Wahi 7 audiences December mein thak chuki hain. Telemetr key active hai lekin credit **0**, isliye naya channel search nahi chala. Spy ads list chali; placement (ad kahan dikhi) PRO maangta hai.
+
+**Aage ka rule:** join Users targeting se aaya. Channel pack se pehle Users ad resume / nayi Users ad. Keys `local/nexa_keys.env` mein, git mein nahi.

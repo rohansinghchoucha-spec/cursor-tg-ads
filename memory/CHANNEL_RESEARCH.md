@@ -4348,4 +4348,4 @@ Aaj reject, inhi top ads ke andar: Alexpay dead May, Upay dead May, Showpay prev
 
 **Naya ad-worthy holder channel aaj nahi mila.** Log groups mein baithe hain. Public channel ya to fake members hai, ya 1000 se chhota, ya app-worker.
 
-**8 Dec shaam:** Cabinet new-ad form mein Target Users khula hai (country, city, language, topic, channel audiences). Placement channel message, feed, video banner, bot banner. Group pin nahi. Group ad = admin ka paid pin (Telega, 24h). `USDTP2PUSDTBUYSELLALLPAYMENTMET` 6146, aaj active, fraud spam, mat lagao. X live search is machine se nahi khula.
+**8 Dec shaam:** Cabinet new-ad form mein Target Users khula hai (country, city, language, topic, channel audiences). Placement channel message, feed, video banner, bot banner. Group ka alag target nahi. Ad 33 `users india apps` yahi Users target thi: India + xWallet, ACPay, Meteor, ATG, 98Pay, ATG PAY, ZKpay ke followers. Ab Stopped, budget 0. Group pin nahi. `USDTP2PUSDTBUYSELLALLPAYMENTMET` 6146, aaj active, fraud spam, mat lagao. X live search is machine se nahi khula.

@@ -4360,4 +4360,8 @@ Aaj reject, inhi top ads ke andar: Alexpay dead May, Upay dead May, Showpay prev
 
 Naya Users ad aaj nahi bani. Wahi 7 audiences December mein thak chuki hain. Telemetr key active hai lekin credit **0**, isliye naya channel search nahi chala. Spy ads list chali; placement (ad kahan dikhi) PRO maangta hai.
 
+**8 Dec, escrow group ka join-channel:** Bade groups (`INDIANP2PESCROW` 7732, `UsdtSellingAndbuyingGroup` 9328, `usdtindiansellef` 8753, Delhi NCR 5663) ke about mein alag channel link nahi. Join khud group hai. `p2p_F2F` ka channel `usd_to_inr` 825 log, aakhri asli post purana (rate 87). `usdtsellersindia` 4344, April 2026 se thanda. `Escrow_P2P_Official` 32k, views ~120, “back soon”. `SafeTheCertX` Europe bank OTC ka directory hai, India seller nahi.
+
+**Nayi Users audience, purani 7 mein nahi:** `cryptoto_inr` channel, **2507**, kuch din pehle “Buying USDT, escrow accepted”, views **805–1462**. `USDTPAY10985` 2181 aaj post karta hai, lekin India payout desk hai, holder nahi.
+
 **Aage ka rule:** join Users targeting se aaya. Channel pack se pehle Users ad resume / nayi Users ad. Keys `local/nexa_keys.env` mein, git mein nahi.

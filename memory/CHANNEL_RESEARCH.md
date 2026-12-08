@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-12-04 — §134 state groups saved. Ads unpe nahi. Rate UPI 119 / Bank 115.
+**Last updated:** 2026-12-08 — §137 seller hunt. CPM 8 test views up, joins not. Rate text still old.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4330,3 +4330,20 @@ Aaj bhi padhne layak, aur pehle se kisi chal rahi ad mein: `linkxwalletnow` (37.
 Aaj reject, inhi top ads ke andar: Alexpay dead May, Upay dead May, Showpay preview khali, Wiseway ab UPI-operator/Raast recruit, Meteor hiring, 98Pay 10 Nov se thanda, ATG PAY 22 Nov sirf invite link, EZPay Sep se thanda, Jaypay 10 Nov, UUPay Jan se thanda, WingsAPP Sep se LetPay pe shift, TXT Pay signup-loot, Binance P2P aur SkyPay preview band, Kunal story channel, Loots Pay football, base_pay 2 log. Mobius aaj USDT 108 bolta hai lekin med views 77 aur 30. ZKPay 29 Nov, med 3300, aaj post nahi. DDpay kal orders, med 2590, akela CPA pehle 1.09.
 
 **Naya pack in 27 mein se nahi banta.** Jo best aaj zinda hai woh ad 28, 38, aur 41 mein already hai.
+
+## 137) 2026-12-08 — CPM 8 test, phir seller hunt (group vs channel)
+
+**quality holders CPM 8, ek din:** Dec 1–5 CPM 5 pe 112–128 views. Dec 8 CPM 8 pe **232 views / 1.86 TON** (din abhi poora nahi tha). Views badhe, matlab xWallet/ATG pe koi upar bid kar raha tha. Joins 231 → **234** (+3) aur **2.18 TON**. Clients nahi badhe. CPM wapas **6**, Active, left **17.34**.
+
+**Tarika badla:** India crypto ranking (TGStat) education/airdrop/signals hai. Seller-intent search (Telemetr + logged-in Telegram, aaj ke posts). X par public index mein naya live holder channel nahi mila; jo links aaye woh purane desk the (`friends_trades` July se thanda, `amotcx` 212 log).
+
+| handle | aaj | faisla |
+|---|---|---|
+| `tamilp2pusdt` | channel, 2932, aaj 850 USDT, 75 views | Sirf yahi asli chhota holder channel. Badi ad ke layak nahi |
+| `USDT_BUY_SELLER_BINANCE_P2P` | channel, 40788, aaj 1100/5000 USDT posts, views 29 aur 72 | Inflated. Mat laga |
+| `cc_p2p` | channel, 649, aaj rate post, 58–93 views | 1000 se kam, Ads nahi |
+| `INR_P2P_USDT` | channel, 161, ~60 views | Ads nahi |
+| `aapayexchange` | 2965, views 500–1700, ~12 din purana | UPI worker app, holder nahi |
+| `usdt_buyer`, `binancep2pusdttoinr`, `usdt_to_inr_crypto`, `usdtoinr2`, `usdtmarketind` | groups | Ads inpe nahi chalti. `usdtmarketind` pe ID documents ka spam hai |
+
+**Naya ad-worthy holder channel aaj nahi mila.** Log groups mein baithe hain. Public channel ya to fake members hai, ya 1000 se chhota, ya app-worker.

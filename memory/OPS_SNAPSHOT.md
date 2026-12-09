@@ -1,8 +1,7 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-08 ~23:30 IST. Header **21.63 TON**.  
-**Resumed:** ad 33 `users india apps` +6 TON, left **6.00**, Active, CPM 1.50, target India + 7 channel audiences. Ad 34 `search sell` +4 TON, left **4.33**, Active, CPM 1.50.  
-**CPM 8 test done:** ad 28 Dec 8 **232 views / 1.86 TON**, joins only 231 → 234. Views rose, clients did not. CPM now **7.00**, Active, left **17.34**.  
+**As of:** 2026-12-09 ~23:05 IST. Header **21.63 TON**.  
+**Since 8 Dec night refill:** users ad +5 joins (spent 2.25, left 3.75). link diwa +4 joins (spent 1.71, left 4.56). quality holders CPM 7 +1 join (spent 0.67, left 16.67). search sell +0 joins (left 4.28, almost no delivery). search bulk +1 join. search escrow 0. china pay stopped at 350 joins.  
 **Since 6 Dec afternoon:** ad 28 spent 0.64, +1 join, left 19.53 (channels tired). Ad 41 +6 joins, left 1.10. Ad 38 +5 joins, left 10.29. Ad 20 +7 joins, left 2.76. Ad 33 +4 joins on 3 TON, left 0.97. Ad 22 +2 joins, left 3.74. No new channel pack.  
 **Rate on channel 5 Dec:** UPI 120 / Bank 118. Ad text still older. Text edit would send the ad to review, so it was left.
 

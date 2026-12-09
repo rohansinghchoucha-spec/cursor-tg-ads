@@ -4362,6 +4362,6 @@ Naya Users ad aaj nahi bani. Wahi 7 audiences December mein thak chuki hain. Tel
 
 **8 Dec, escrow group ka join-channel:** Bade groups (`INDIANP2PESCROW` 7732, `UsdtSellingAndbuyingGroup` 9328, `usdtindiansellef` 8753, Delhi NCR 5663) ke about mein alag channel link nahi. Join khud group hai. `p2p_F2F` ka channel `usd_to_inr` 825 log, aakhri asli post purana (rate 87). `usdtsellersindia` 4344, April 2026 se thanda. `Escrow_P2P_Official` 32k, views ~120, “back soon”. `SafeTheCertX` Europe bank OTC ka directory hai, India seller nahi.
 
-**Nayi Users audience, purani 7 mein nahi:** `cryptoto_inr` channel, **2507**, kuch din pehle “Buying USDT, escrow accepted”, views **805–1462**. `USDTPAY10985` 2181 aaj post karta hai, lekin India payout desk hai, holder nahi.
+**9 Dec:** `quality sellers` band. **18 TON, 16 joins, ek join 1.13.** Channels: `TF_Exchange` fantasy/bookie cashout, aaj CDM rate, views 331–658. `bhaartpay` aaj sell/token, views ~750. `quickpayoffical1` USDT 118 + deposit bonus, latest views 78. Bookie/gaming allowed. Naya live isi type ka, purani ad mein nahi: `bcgame_india` 7248, aaj bonus code, views 101. `bcgamewinbig` 32k global casino. Fantasy-tips channels (Dream11 guru) USDT bechne wale nahi.
 
 **Aage ka rule:** join Users targeting se aaya. Channel pack se pehle Users ad resume / nayi Users ad. Keys `local/nexa_keys.env` mein, git mein nahi.

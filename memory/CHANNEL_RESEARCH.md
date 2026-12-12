@@ -4365,3 +4365,25 @@ Naya Users ad aaj nahi bani. Wahi 7 audiences December mein thak chuki hain. Tel
 **9 Dec:** `quality sellers` band. **18 TON, 16 joins, ek join 1.13.** Channels: `TF_Exchange` fantasy/bookie cashout, aaj CDM rate, views 331–658. `bhaartpay` aaj sell/token, views ~750. `quickpayoffical1` USDT 118 + deposit bonus, latest views 78. Bookie/gaming allowed. Naya live isi type ka, purani ad mein nahi: `bcgame_india` 7248, aaj bonus code, views 101. `bcgamewinbig` 32k global casino. Fantasy-tips channels (Dream11 guru) USDT bechne wale nahi.
 
 **Aage ka rule:** join Users targeting se aaya. Channel pack se pehle Users ad resume / nayi Users ad. Keys `local/nexa_keys.env` mein, git mein nahi.
+
+## 138) 2026-12-12 — holder/buyer hunt, public ads + live preview
+
+Telemetr public ads (`USDT`, `sell USDT`, `bookie`, geo IN) aur channel index. Phir `t.me/s` live. Bookie tip channels (Malik, 12th Man, Bullet) USDT bechne wale nahi.
+
+| handle | aaj | faisla |
+|---|---|---|
+| `novapay21` | 3290 / med **1500** / **aaj** rate 112, USDT top-up | **Candidate.** Kisi chal rahi ad mein nahi |
+| `propay_1688` | 5960 / med 1580 / last **4 Dec**, wahi NovaPay | Sister. Dono ek ad mein mat daalna |
+| `hkpay_mmpay_umoney` | 2670 / med 203 / 8 Dec, sell-order balance | Patla. Extra nahi |
+| `horespay` | aaj rate 113.80, 500–5000 USDT | **409** log. Ads nahi |
+| `tamilp2pusdt` | 2930 / med 250 / **aaj** 850 aur 500 USDT sale | Asli chhota holder. Pehle se pata. Badi ad nahi |
+| `cryptoto_inr` | 2470 / med 3490 / 5 Dec | Aakhri post mazak. Purani buy post ab bhi page par |
+| `reddyannabookofficial` | 20900 / med 1040 / 6 Dec | Bookie ID, INR deposit. USDT rate nahi |
+| `bcgame_india` | 7230 / med 351 / kal bonus code | Pehle se WATCH |
+| `showxpay` | 9630 / med 362 / **24 Oct** | Ab bhi thanda |
+| `linkpay_link_pay` | 3940 / med **41** / aaj | Dead reach |
+| `fairplay_live_official` | views almost zero | ID ads, mat lagao |
+| `usdt_buy_seller_binance_p2p` | pehle 40k, views 29–72 | Inflated. Mat lagao |
+| `usdtindiahub` | 2810, last post 2023 | Dead |
+
+Groups (`usdtp2pindia`, `usdtp2pindian`) Ads pe nahi chalte. Naya pack nahi bana. Agli Users audience mein `novapay21` alag se try ho sakta hai.

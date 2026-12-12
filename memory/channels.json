@@ -266,7 +266,7 @@
     "showxpay": {
       "status": "DROP",
       "lane": "china_pay",
-      "note": "2026-09-02 21.5k/270/23d stale official — competitor dest, not our 8"
+      "note": "2026-12-12 recheck: 9630 subs, med 362, last post 24 Oct. Still stale. DROP stands."
     },
     "mobiuspetech": {
       "status": "DROP",
@@ -839,7 +839,37 @@
     "cryptoto_inr": {
       "status": "WATCH",
       "lane": "p2p_board",
-      "note": "2026-12-08: 2507 subs, channel. Recent post Buying USDT escrow accepted, views 805 and 1462. Not in the old Users ad. Next Users audience."
+      "note": "2026-12-12: 2470 subs, med views 3490, last post 5 Dec is a joke. Older post still Buying USDT escrow. Not a fresh holder board."
+    },
+    "novapay21": {
+      "status": "CANDIDATE",
+      "lane": "china_pay",
+      "note": "2026-12-12: 3290 subs, med 1500, posted today, deposit rate 112, top up USDT. Not in any running ad. Best unused live desk from this hunt."
+    },
+    "propay_1688": {
+      "status": "WATCH",
+      "lane": "china_pay",
+      "note": "2026-12-12: 5960 subs, med 1580, last real post 4 Dec, same NovaPay 112 top-up as novapay21. Sister, do not stack both in one ad."
+    },
+    "hkpay_mmpay_umoney": {
+      "status": "WATCH",
+      "lane": "china_pay",
+      "note": "2026-12-12: MMPay official, 2670 subs, med 203, last 8 Dec. Sell-order balance posts. Views thin."
+    },
+    "horespay": {
+      "status": "SKIP",
+      "lane": "china_pay",
+      "note": "2026-12-12: live rate 113.80 and 500-5000 USDT copy, but only 409 subs. Ads cannot target it."
+    },
+    "linkpay_link_pay": {
+      "status": "SKIP",
+      "lane": "china_pay",
+      "note": "2026-12-12: 3940 subs, med views 41. UPI-token clone, dead reach."
+    },
+    "reddyannabookofficial": {
+      "status": "WATCH",
+      "lane": "bookie",
+      "note": "2026-12-12: 20900 subs, med 1040, last 6 Dec. Cricket ID and INR deposit, no USDT rate post."
     },
     "network_public": {
       "status": "WATCH",

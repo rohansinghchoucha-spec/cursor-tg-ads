@@ -1,6 +1,9 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-12 ~13:40 IST. Header **21.63 TON** (9 Dec se nahi hila).  
+**As of:** 2026-12-12 ~13:50 IST. Header **13.63 TON**.  
+Join de rahe the aur band the, unhe Active kiya, budget se: `link diwa reach` **+4** (left 4.00, Active, CPM 6). `holders acpay tf bhaarat` **+4** (left 4.00, Active, CPM 6). Text/channel nahi chheda.  
+`users india apps` pehle se Active tha, budget **0**, isliye status nahi badla. `quality holders` Active, left 13.58. `8 new china pay` Stopped chhoda (dead channels).  
+**Earlier 12 Dec read:** Header was 21.63.  
 **Live:** `quality holders` Active, CPM 7, left **13.58**, spent 113.42, **239 joins**, CPA 0.47. `linkxwalletnow` + `atgofficiale`. 9 Dec left 16.67 tha, uske baad **3.09** kharch.  
 `users india apps` Active likha hai, budget **0**, spent 91, **328 joins**, CPA **0.28**. 9 Dec left 3.75 tha, woh khatam. Delivery ruk gayi.  
 `link diwa reach` Stopped, budget 0, spent 54, **85 joins**, CPA 0.64. 9 Dec left 4.56 tha.  

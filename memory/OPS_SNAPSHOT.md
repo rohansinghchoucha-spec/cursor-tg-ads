@@ -1,6 +1,11 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-09 ~23:05 IST. Header **21.63 TON**.  
+**As of:** 2026-12-12 ~13:40 IST. Header **21.63 TON** (9 Dec se nahi hila).  
+**Live:** `quality holders` Active, CPM 7, left **13.58**, spent 113.42, **239 joins**, CPA 0.47. `linkxwalletnow` + `atgofficiale`. 9 Dec left 16.67 tha, uske baad **3.09** kharch.  
+`users india apps` Active likha hai, budget **0**, spent 91, **328 joins**, CPA **0.28**. 9 Dec left 3.75 tha, woh khatam. Delivery ruk gayi.  
+`link diwa reach` Stopped, budget 0, spent 54, **85 joins**, CPA 0.64. 9 Dec left 4.56 tha.  
+`8 new china pay` Stopped, **350 joins**, spent 97, CPA 0.28.  
+Search: sell left 4.18 (16 joins, CPA 0.18, delivery patli), bulk left 2.78 (4 joins), escrow left 2.84 (0 joins). `china apps 10` Active, left **0.76**, 158 joins, CPA 0.50.  
 **Since 8 Dec night refill:** users ad +5 joins (spent 2.25, left 3.75). link diwa +4 joins (spent 1.71, left 4.56). quality holders CPM 7 +1 join (spent 0.67, left 16.67). search sell +0 joins (left 4.28, almost no delivery). search bulk +1 join. search escrow 0. china pay stopped at 350 joins.  
 **Since 6 Dec afternoon:** ad 28 spent 0.64, +1 join, left 19.53 (channels tired). Ad 41 +6 joins, left 1.10. Ad 38 +5 joins, left 10.29. Ad 20 +7 joins, left 2.76. Ad 33 +4 joins on 3 TON, left 0.97. Ad 22 +2 joins, left 3.74. No new channel pack.  
 **Rate on channel 5 Dec:** UPI 120 / Bank 118. Ad text still older. Text edit would send the ad to review, so it was left.

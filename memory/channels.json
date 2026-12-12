@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-10-25",
+  "updated_at": "2026-12-08",
+  "next_spend": "2026-12-04 corrected: do not refill ad 33 (linkx+ATG already in active ad 28; other 33 channels stale or hiring). Keep ad 28. Move search 36+37 into 28. New ad only acpayschannel + TF_Exchange + bhaartpay. See §131.",
+  "hunt_2026_12_04": "One public USDT IN pull. atgofficiale advertises itself. linkxwalletnow not a buyer. New dests propay_1688 WATCH, gepayfamily/fastpayind/superpaycs1 skip. See §129.",
   "brand": "Nexa Desk Pay",
   "destination": "t.me/safepathdeals",
   "support": [
@@ -84,7 +86,7 @@
     "usdt_buy_seller_binance_p2p": {
       "status": "EXHAUSTED",
       "lane": "otc_p2p",
-      "note": "Was top delivery; old ad exhausted — do not put in next Primary 8"
+      "note": "2026-12-08: still a channel, 40788 subs, but today's sale posts (1100 and 5000 USDT at 95) got 29 and 72 views. Inflated. Do not spend."
     },
     "skypay_payment_backup_01": {
       "status": "EXHAUSTED",
@@ -264,7 +266,7 @@
     "showxpay": {
       "status": "DROP",
       "lane": "china_pay",
-      "note": "2026-09-02 21.5k/270/23d stale official — competitor dest, not our 8"
+      "note": "2026-12-12 recheck: 9630 subs, med 362, last post 24 Oct. Still stale. DROP stands."
     },
     "mobiuspetech": {
       "status": "DROP",
@@ -837,7 +839,37 @@
     "cryptoto_inr": {
       "status": "WATCH",
       "lane": "p2p_board",
-      "note": "2026-10-13 live 3.16k/med 602 but latest views 54. Posts are Buying 100 USDT at 102. Not the third test."
+      "note": "2026-12-12: 2470 subs, med views 3490, last post 5 Dec is a joke. Older post still Buying USDT escrow. Not a fresh holder board."
+    },
+    "novapay21": {
+      "status": "CANDIDATE",
+      "lane": "china_pay",
+      "note": "2026-12-12: 3290 subs, med 1500, posted today, deposit rate 112, top up USDT. Not in any running ad. Best unused live desk from this hunt."
+    },
+    "propay_1688": {
+      "status": "WATCH",
+      "lane": "china_pay",
+      "note": "2026-12-12: 5960 subs, med 1580, last real post 4 Dec, same NovaPay 112 top-up as novapay21. Sister, do not stack both in one ad."
+    },
+    "hkpay_mmpay_umoney": {
+      "status": "WATCH",
+      "lane": "china_pay",
+      "note": "2026-12-12: MMPay official, 2670 subs, med 203, last 8 Dec. Sell-order balance posts. Views thin."
+    },
+    "horespay": {
+      "status": "SKIP",
+      "lane": "china_pay",
+      "note": "2026-12-12: live rate 113.80 and 500-5000 USDT copy, but only 409 subs. Ads cannot target it."
+    },
+    "linkpay_link_pay": {
+      "status": "SKIP",
+      "lane": "china_pay",
+      "note": "2026-12-12: 3940 subs, med views 41. UPI-token clone, dead reach."
+    },
+    "reddyannabookofficial": {
+      "status": "WATCH",
+      "lane": "bookie",
+      "note": "2026-12-12: 20900 subs, med 1040, last 6 Dec. Cricket ID and INR deposit, no USDT rate post."
     },
     "network_public": {
       "status": "WATCH",
@@ -1768,7 +1800,27 @@
     "tamilp2pusdt": {
       "status": "WATCH",
       "lane": "otc_p2p",
-      "note": "2026-10-13 live 2.96k/med 234/today. Real $500-1500 sale posts. Thin second test, separate from quality 5 and from zkpay108."
+      "note": "2026-12-08: 2932 subs, med ~267. Today a real 850 USDT lot, 75 views. Only live small-holder channel. Too thin for a big ad."
+    },
+    "cc_p2p": {
+      "status": "SKIP",
+      "lane": "otc_p2p",
+      "note": "2026-12-08: CryptoClub buyer desk, 649 subs, posts today at 58-93 views. Under 1000, Ads cannot target."
+    },
+    "INR_P2P_USDT": {
+      "status": "SKIP",
+      "lane": "otc_p2p",
+      "note": "2026-12-08: desk promo channel, 161 subs, ~60 views. Under 1000."
+    },
+    "aapayexchange": {
+      "status": "DROP",
+      "lane": "upi_worker",
+      "note": "2026-12-08: 2965 subs, last posts ~12 days, views 524-1724. UPI-worker app, not holders sitting."
+    },
+    "usdtmarketind": {
+      "status": "BLOCK",
+      "lane": "group_not_ads",
+      "note": "2026-12-08: group, not a channel. Feed is ID-document offers, not USDT holders."
     },
     "rogen_0": {
       "status": "DROP",

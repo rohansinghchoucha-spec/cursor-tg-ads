@@ -1,6 +1,6 @@
 # Channel Research Memory (permanent)
 
-**Last updated:** 2026-11-25 21:10 IST — §127 full git handoff refresh (transcript + restore pack).
+**Last updated:** 2026-12-08 — §137 seller hunt. CPM 8 test views up, joins not. Rate text still old.
 **Owner chats:**
 - Current performance: `bc-29fb44ad-c9b1-4dec-9ea5-fb00c0b22789` (Telegram ad performance)
 - Recommend→drop history: `bc-9eb05ff1-69f0-4877-b7f2-0cf27bedb69d` (Telegram ads activation issue)
@@ -4162,3 +4162,228 @@ User: chat + web research + har data Git pe rahe taaki naya Cursor ID + git conn
 - `memory/SECRETS.TEMPLATE.env` — key **names** only (values = `local/` / password manager)
 
 **Git pe nahi:** 2FA password, cookies, API keys, wallet seeds. Ads phone `+447436763940` ops field ke tor pe handoff mein hai.
+
+## 128) 2026-12-03 — cabinet live. Resume, lekin free TON nahi.
+
+Login `ads.telegram.org` account **Rohan Singh**. Header budget **0.63 TON**. Naya hunt nahi. Pack 19–24 / 29–32 / 35 on nahi. CPM/text edit nahi.
+
+| ad | status | left | views | clicks | actions | CPM |
+|---|---|---|---|---|---|---|
+| 33 users | **Active** | **0.2615** | 53,826 | 1,714 | **308** | 1.50 |
+| 28 holders | **Active** | **1.875** | 21,027 | 1,434 | **224** | 5.00 |
+| 38 link diwa | Stopped | 0 | 8,401 | 389 | 65 | 5.00 |
+| 40 ddpay | Stopped | 0 | 2,401 | 87 | 11 | 5.00 |
+| 37 search escrow | Active | 2.877 | 82 | 3 | **0** | 1.50 |
+| 36 search bulk | Active | 2.8395 | 107 | 12 | **2** | 1.50 |
+| 34 search sell | Active | 0.609 | 1,594 | 147 | 13 | 1.50 |
+
+**Plan:** 0.63 se naya load nahi. Search **36+37** (~5.72 TON, 2 joins) wapas account, phir `incrAdBudget` pehle **33** (khatam hone wala, 308 joins), phir **28**. **38** chhota baad mein. **40** abhi nahi. **34** abhi mat chhedo.
+
+Channel health same turn: `linkxwalletnow` post 3 Dec, `atgofficiale` 2 Dec, link+diwa zinda, `xwallet7` recruit = naya ad nahi, `xwalletcorporate` 27 Oct = SKIP.
+
+| handle | aaj | faisla |
+|---|---|---|
+| `linkxwalletnow` | post **3 Dec 06:01 UTC**, USDT recharge / xCoins | Ad **28** ka core — resume |
+| `atgofficiale` | post **2 Dec**, INR orders + commission | Ad **28** saath — resume |
+| `linkpay8` | token-sell / UPI posts, views ~5k–25k | Ad **38** — chhota resume |
+| `diwapay` | 2 Dec reward wapas, views ~5k–9k | Ad **38** — chhota resume |
+| `ddpay9999` | USDT-deposit push, views ~1.6k–3k | Ad **40** sirf chhota, CPA 1.14 |
+| `xwallet7` | 1Pay / commission recruit, invite links | **naya ad nahi** |
+| `xwalletcorporate` | last post **27 Oct** | SKIP |
+
+Rate (naya ad banega tab): `safepathdeals` latest preview UPI **119** / Bank **116**. Active ads rate ke liye edit mat.
+
+## 129) 2026-12-04 — holder map + ek sasta USDT pull. Naya ad nahi.
+
+Ek public call `telemetr.com/api/v1/ads?q=USDT&geo=IN&limit=15` (4 Dec). Placement list free payload mein nahi (`placementCount` 0). Chrome / Pro nahi chalaya.
+
+**Best khud kahan ads laga rahe:** `linkxwalletnow` is pull mein buyer nahi. `atgofficiale` **khud** advertise kar raha hai, CTA = apna channel, copy rate 110 / 4.5%. `xwallet7` bhi khud ko bech raha hai (affiliate, hamara winner nahi). Oct lock ab bhi: Mobius inhi desks pe kharidta tha; free API unki placement list nahi deti.
+
+**Aaj ke naye dest, live `t.me/s`, ad mein nahi:**
+
+| handle | size | post | faisla |
+|---|---|---|---|
+| `propay_1688` | 6.32k | 4 Dec, deposit rate 112, top up USDT | WATCH. Creative cloak-suspect. Views median nahi. Pack mein mat daalo |
+| `gepayfamily` | 1.69k | 1 Dec, bonus + team reward | worker recruit, naya class nahi |
+| `fastpayind` | 65 | 4 Dec, ₹150 order | SKIP, chhota |
+| `superpaycs1` | preview khali | — | SKIP |
+
+## 130) 2026-12-04 ~14:25 IST — har ad ke channels live. Ad 33 ab khali.
+
+Cabinet session zinda thi. Header **0.63**. Ad **33** ab **Stopped, left 0**, spent 81, **308** joins, CPA **0.26**. Ad **28** Active, left **1.14**, spent 105.86, **226** joins, CPA **0.47**. Search 36 left 2.83 / 37 left 2.87 ab bhi.
+
+**Ab chalao:** 36+37 wapas, phir **33** refill (targets edit mat — review). **28** chalne do. **38** baad mein chhota. **40** aur packs 19/20/21/22/23/31/32 mat on.
+
+**33 ke andar aaj theek:** `linkxwalletnow` 37.8k / med 1910, `atgofficiale` 5.8k / 684, `acpayschannel` 18.1k / 3900 (USDT posts). **33 ke andar mat maano fresh:** `pay98pay` last 10 Nov, `ATGpay_iop` last 22 Nov, `zkpay108` last 29 Nov, `MeteorpayEliteChannel00011` ab assistant hiring ₹150/day.
+
+**28 clean:** sirf linkx + ATG, dono aaj.
+
+**38 baad mein:** `Linkpay8` 36.7k / med 16500 aaj-kal, `diwapay` 82.7k / 6730 aaj. CPA 0.65.
+
+**Mat on, live confirm:** Ad 20 `Alexpay_Channel` May / 0 views, `UpayWalle_Mahagames` May, `wiseway_payment` ab Pakistan Raast. Ad 19 `loots_pay` football hijack, `base_pay` 2 members, `txtpayz` loot, `KUNAL_LOOTS` story rename. Ad 22 Mobius med 81, `Ez_india` 21 Sep, `Jaypay_8` 10 Nov. Ad 23 sirf 3 joins / 40 TON. Ad 21 agent handles khali ya galat geo. `linkpay888jack` official LinkPay nahi.
+
+## 131) 2026-12-04 — user screenshot. Ad 33 as-is MAT bharo. Repeat + dead.
+
+User ne cabinet screenshot bheja (15:01). Numbers §130 se match. Holders left screenshot pe **1.09** (subah 1.14 tha, chal raha hai). Rule yaad: ek ad mein 8–25 channels mat, dead paisa khaate hain. Same channel do ads mein mat.
+
+**Repeat jo paisa do baar khata:**
+
+| handle | kin ads mein |
+|---|---|
+| `linkxwalletnow` | **28** (Active) + 33 + 20 |
+| `atgofficiale` | **28** (Active) + 33 + 23 |
+| `Linkpay8` + `diwapay` | 38 + 20 |
+| `DDpay9999` | 40 + 22 |
+| `acpayschannel` | 33 + 30 |
+| `MeteorpayEliteChannel00011` | 33 + 30 + 22 |
+| `TF_Exchange` | 29 + 24 |
+| `bhaartpay` | 29 + 23 |
+
+**Final, sirf real holder, koi repeat nahi:**
+
+- Chalta rehne do: Ad **28** = `linkxwalletnow` + `atgofficiale`. Dono aaj live. Inhe nayi ad mein mat daalo.
+- Naya chhota ad tab, jab TON ho, **3 channel, zero overlap:** `acpayschannel` (18.1k / med 3900, aaj USDT recharge), `TF_Exchange` (aaj CDM $101–$1000 rate board), `bhaartpay` (₹50k–₹1L sellers, views patle 774).
+- Ad **33 mat on** karo. 7 mein se 2 pehle se 28 pe hain. Baaki `pay98pay`, `ATGpay_iop`, `zkpay108` thande, Meteor ab hiring.
+- Link/Diwa/DDpay is holder-only list mein nahi. Woh order-worker hain, 500+ badge nahi.
+- Search 36+37 ka parked ~5.7 TON 33 pe mat daalo. Holder ad **28** pe daalo, kyunki wahi clean 2 hain. Naya 3-channel ad alag TON pe, review ke baad.
+
+## 132) 2026-12-04 — LinkPay, family, kaun ads kharidta hai. Select list same.
+
+`linkpay8` live: 36.7k / med **16600** / 2 Dec, Paytm token sell. Category = china-pay **order worker**. USDT deposit bhi lete hain (public guide ~₹111) lekin badge 10k–60k wala holder nahi. Ad 38 CPA 0.65. **Theek crowd, final 5 se better nahi.** `linkpay888jack` nakli. 999pay clones naam LinkPay rakhte hain.
+
+Family live, select se better koi nahi:
+
+| handle | size | faisla |
+|---|---|---|
+| `atg1pay` | 58, aaj, ATG jaisa copy, khud ads | bahut chhota |
+| `atgpayyofficial` | 671 / med 96, 8 Nov, 1k–20k USDT bonus | patla |
+| `acpay00001` | 2.1k / med 579, 16 Nov, “I need USDT”, gateway/gaming/stock | alag fund desk, ACPay app se chhota |
+| `xwalletme88` | 270 | same copy, chhota |
+
+**Kaun ads chala raha (India archive, placement list free mein nahi, `placementCount` 0):**
+
+- `atgofficiale` khud ko bechta hai, Nov–Dec, orders 30x. Kis channel pe dikhaya, list nahi mili.
+- `bhaartpay` khud ko bechta hai, USDT→eRupee, rate 110–112, last 2 Dec.
+- `xwallet7` affiliate khud ko bechta hai, game partner, rate 120. `linkxwalletnow` is feed mein buyer nahi.
+- `atg1pay` aaj khud ko bech raha hai, 58 log.
+- LinkPay, ACPay official, TF Exchange: is archive mein buyer nahi mile.
+
+Web pe bada naya community nahi. Official ghar wahi `linkxwalletnow` aur `linkpay8`. Select list change nahi.
+
+## 133) 2026-12-04 — 500–5000 aur usse upar, naya hunt. Lock se better nahi.
+
+Public ads + catalog. Live `t.me/s`. xWallet/ATG lock.
+
+| handle | aaj | band | faisla |
+|---|---|---|---|
+| `tamilp2pusdt` | 2.9k / med 247, **aaj** $1000 aur $1500 sale | 500–1500, asli log | Patla. Ad tez nahi chalegi. Lock se better nahi. Baad mein chhota test ho sakta hai |
+| `novapay21` | 2.8k / med 1360, aaj, USDT 112 | app recharge | ACPay se chhota |
+| `propay_1688` | 6.3k / med 1300, aaj, deposit 112 | app recharge | Pehle WATCH, cloak. ACPay se better nahi |
+| `glpay21` | 2.0k / med 345, aaj, har order ₹6 | chhota order | Holder nahi |
+| `usdt_market_trustpay` | 14.7k / med 2970, 1 Dec | warning post: withdrawal proof mat maano | Mat lagao |
+| `horespay` | preview band | — | Ads pe dikha, dekh nahi sake |
+| `meteorpayofficialchannel4444` | maintenance, kaam mat karo | — | Skip |
+| `rhinopaymentchannel666666` | Sept se band likha hai | — | Skip |
+| `offer_xc` | 315 log | rswallet | Skip |
+
+**Naya better channel nahi.** Select list same.
+
+## 134) 2026-12-04 — state groups SAVE. Ad inpe nahi.
+
+Telegram Ads group pe nahi chalti. Sirf yaad.
+
+| naam | handle | kya hai |
+|---|---|---|
+| Delhi NCR USDT seller buyer | `delhincrhonestusdtsellerbuyer` | group, preview nahi, ~5300, active traders |
+| India buy and sell | `Indiabuyandsellgroup` | group, preview nahi |
+| P2P face to face | `p2p_f2f` | preview nahi |
+| Crypto India United | `CryptoIndiaUnited` | public page May 2025 se thanda. Asli OTC group ke andar hai. Reddit isko escrow wala maanta hai |
+| Bihar USDT traders | public group, handle is dump mein nahi | ~2800 |
+| Bangalore sellers | `usdtsellersindia` | channel, last April 2026, rate ₹86, thanda |
+
+Gujarat, Punjab, Kerala, Mumbai ka ad-usable channel nahi mila.
+
+**Rate ab, nayi ad ke liye:** `safepathdeals` 4 Dec 06:17 UTC, `nexadeskrates` se naya. UPI **119** / Bank **115**. Active ad 28 ka text mat chhedo.
+
+## 135) 2026-12-04 ~17:10 IST — resume + nayi ad. Groups ad mein nahi.
+
+Header pehle **50.63** (naya credit). Search 36/37 Active hone ki wajah se budget wapas nahi aata. Unhe chheda nahi.
+
+- Ad **28** quality holders: +20. Left **21.07**. Active. Text/CPM same.
+- Nayi ad **41** `holders acpay tf bhaarat`: **In Review**, 5 TON, CPM 5, 1 view/day. Channels sirf `acpayschannel`, `TF_Exchange`, `bhaartpay`. Text `UPI ₹119 · Bank ₹115`. Dest `t.me/safepathdeals`. Picture off, ad 28 jaisa.
+- Header baad mein **25.63**.
+
+## 136) 2026-12-06 — top 5 join ads ke saare channels, aaj ka live check.
+
+Lifetime spend ~**627 TON**, joins ~**1460**. Top 5 ads = is spend ka bada hissa aur joins ka ~80%.
+
+| ad | joins | spent | aaj |
+|---|---|---|---|
+| 20 `8 new china pay` | 334 | 93 | Band |
+| 33 `users india apps` | 308 | 81 | Band |
+| 28 `quality holders` | 230 | 107 | Chal rahi |
+| 22 `china apps 10` | 143 | 75 | Band |
+| 19 `8 channel testing` | 131 | 40 | Band |
+
+Aaj bhi padhne layak, aur pehle se kisi chal rahi ad mein: `linkxwalletnow` (37.9k / med 1930, aaj USDT rate), `atgofficiale` (aaj orders, med 334), `Linkpay8` (med 17200, 2 Dec token), `diwapay` (med 6200, aaj orders), `acpayschannel` (med 4210, kal commission).
+
+Aaj reject, inhi top ads ke andar: Alexpay dead May, Upay dead May, Showpay preview khali, Wiseway ab UPI-operator/Raast recruit, Meteor hiring, 98Pay 10 Nov se thanda, ATG PAY 22 Nov sirf invite link, EZPay Sep se thanda, Jaypay 10 Nov, UUPay Jan se thanda, WingsAPP Sep se LetPay pe shift, TXT Pay signup-loot, Binance P2P aur SkyPay preview band, Kunal story channel, Loots Pay football, base_pay 2 log. Mobius aaj USDT 108 bolta hai lekin med views 77 aur 30. ZKPay 29 Nov, med 3300, aaj post nahi. DDpay kal orders, med 2590, akela CPA pehle 1.09.
+
+**Naya pack in 27 mein se nahi banta.** Jo best aaj zinda hai woh ad 28, 38, aur 41 mein already hai.
+
+## 137) 2026-12-08 — CPM 8 test, phir seller hunt (group vs channel)
+
+**quality holders CPM 8, ek din:** Dec 1–5 CPM 5 pe 112–128 views. Dec 8 CPM 8 pe **232 views / 1.86 TON** (din abhi poora nahi tha). Views badhe, matlab xWallet/ATG pe koi upar bid kar raha tha. Joins 231 → **234** (+3) aur **2.18 TON**. Clients nahi badhe. CPM wapas **6**, Active, left **17.34**.
+
+**Tarika badla:** India crypto ranking (TGStat) education/airdrop/signals hai. Seller-intent search (Telemetr + logged-in Telegram, aaj ke posts). X par public index mein naya live holder channel nahi mila; jo links aaye woh purane desk the (`friends_trades` July se thanda, `amotcx` 212 log).
+
+| handle | aaj | faisla |
+|---|---|---|
+| `tamilp2pusdt` | channel, 2932, aaj 850 USDT, 75 views | Sirf yahi asli chhota holder channel. Badi ad ke layak nahi |
+| `USDT_BUY_SELLER_BINANCE_P2P` | channel, 40788, aaj 1100/5000 USDT posts, views 29 aur 72 | Inflated. Mat laga |
+| `cc_p2p` | channel, 649, aaj rate post, 58–93 views | 1000 se kam, Ads nahi |
+| `INR_P2P_USDT` | channel, 161, ~60 views | Ads nahi |
+| `aapayexchange` | 2965, views 500–1700, ~12 din purana | UPI worker app, holder nahi |
+| `usdt_buyer`, `binancep2pusdttoinr`, `usdt_to_inr_crypto`, `usdtoinr2`, `usdtmarketind` | groups | Ads inpe nahi chalti. `usdtmarketind` pe ID documents ka spam hai |
+
+**Naya ad-worthy holder channel aaj nahi mila.** Log groups mein baithe hain. Public channel ya to fake members hai, ya 1000 se chhota, ya app-worker.
+
+**8 Dec raat:** Channel ke alawa jo targeting chali:
+
+| ad | target | spent | joins | ek join | faisla |
+|---|---|---|---|---|---|
+| 33 users india apps | Users: India + 7 channel followers | 85 | 316 | 0.27 | Sabse sasta. +6 TON, Active |
+| 34 search sell | 10 search queries | 2.67 | 15 | 0.18 | Chhota sample, sasta. +4 TON, Active |
+| 36 search bulk inr | 10 queries | 0.20 | 2 | 0.10 | Bahut chhota. Pehle se Active, paisa nahi badhaya |
+| 35 search apps | 10 queries | 3.00 | 4 | 0.75 | Resume nahi |
+| 37 search escrow | 10 queries | 0.14 | 0 | — | Resume nahi |
+
+Naya Users ad aaj nahi bani. Wahi 7 audiences December mein thak chuki hain. Telemetr key active hai lekin credit **0**, isliye naya channel search nahi chala. Spy ads list chali; placement (ad kahan dikhi) PRO maangta hai.
+
+**8 Dec, escrow group ka join-channel:** Bade groups (`INDIANP2PESCROW` 7732, `UsdtSellingAndbuyingGroup` 9328, `usdtindiansellef` 8753, Delhi NCR 5663) ke about mein alag channel link nahi. Join khud group hai. `p2p_F2F` ka channel `usd_to_inr` 825 log, aakhri asli post purana (rate 87). `usdtsellersindia` 4344, April 2026 se thanda. `Escrow_P2P_Official` 32k, views ~120, “back soon”. `SafeTheCertX` Europe bank OTC ka directory hai, India seller nahi.
+
+**9 Dec:** `quality sellers` band. **18 TON, 16 joins, ek join 1.13.** Channels: `TF_Exchange` fantasy/bookie cashout, aaj CDM rate, views 331–658. `bhaartpay` aaj sell/token, views ~750. `quickpayoffical1` USDT 118 + deposit bonus, latest views 78. Bookie/gaming allowed. Naya live isi type ka, purani ad mein nahi: `bcgame_india` 7248, aaj bonus code, views 101. `bcgamewinbig` 32k global casino. Fantasy-tips channels (Dream11 guru) USDT bechne wale nahi.
+
+**Aage ka rule:** join Users targeting se aaya. Channel pack se pehle Users ad resume / nayi Users ad. Keys `local/nexa_keys.env` mein, git mein nahi.
+
+## 138) 2026-12-12 — holder/buyer hunt, public ads + live preview
+
+Telemetr public ads (`USDT`, `sell USDT`, `bookie`, geo IN) aur channel index. Phir `t.me/s` live. Bookie tip channels (Malik, 12th Man, Bullet) USDT bechne wale nahi.
+
+| handle | aaj | faisla |
+|---|---|---|
+| `novapay21` | 3290 / med **1500** / **aaj** rate 112, USDT top-up | **Candidate.** Kisi chal rahi ad mein nahi |
+| `propay_1688` | 5960 / med 1580 / last **4 Dec**, wahi NovaPay | Sister. Dono ek ad mein mat daalna |
+| `hkpay_mmpay_umoney` | 2670 / med 203 / 8 Dec, sell-order balance | Patla. Extra nahi |
+| `horespay` | aaj rate 113.80, 500–5000 USDT | **409** log. Ads nahi |
+| `tamilp2pusdt` | 2930 / med 250 / **aaj** 850 aur 500 USDT sale | Asli chhota holder. Pehle se pata. Badi ad nahi |
+| `cryptoto_inr` | 2470 / med 3490 / 5 Dec | Aakhri post mazak. Purani buy post ab bhi page par |
+| `reddyannabookofficial` | 20900 / med 1040 / 6 Dec | Bookie ID, INR deposit. USDT rate nahi |
+| `bcgame_india` | 7230 / med 351 / kal bonus code | Pehle se WATCH |
+| `showxpay` | 9630 / med 362 / **24 Oct** | Ab bhi thanda |
+| `linkpay_link_pay` | 3940 / med **41** / aaj | Dead reach |
+| `fairplay_live_official` | views almost zero | ID ads, mat lagao |
+| `usdt_buy_seller_binance_p2p` | pehle 40k, views 29–72 | Inflated. Mat lagao |
+| `usdtindiahub` | 2810, last post 2023 | Dead |
+
+Groups (`usdtp2pindia`, `usdtp2pindian`) Ads pe nahi chalte. Naya pack nahi bana. Agli Users audience mein `novapay21` alag se try ho sakta hai.

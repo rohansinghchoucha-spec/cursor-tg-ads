@@ -4387,3 +4387,19 @@ Telemetr public ads (`USDT`, `sell USDT`, `bookie`, geo IN) aur channel index. P
 | `usdtindiahub` | 2810, last post 2023 | Dead |
 
 Groups (`usdtp2pindia`, `usdtp2pindian`) Ads pe nahi chalte. Naya pack nahi bana. Agli Users audience mein `novapay21` alag se try ho sakta hai.
+
+## 139) 2026-12-16 — aur live desk, ads archive se
+
+Jeete hue channel pehle competitor ke ad button se mile: jis app ne India mein “USDT rate” ka ad chalaya, uska destination `linkxwalletnow` aur `atgofficiale` tha. Users ad unke followers pe chali, channel ad unke andar. Guides (MangoAds, Primores) yahi kehte hain: member mat gino, aakhri post aur views dekho. X par aaj naya holder channel nahi mila. “RAT fund / UPI account chahiye” wale desk skip.
+
+Aaj ke archive se, running ad (sirf xWallet + ATG) mein nahi:
+
+| handle | aaj | faisla |
+|---|---|---|
+| `novapay21` | 3570 / med 1330 / aaj, rate 112 | Candidate |
+| `mobiuswallet` | 2570 / med 350 / aaj, rate 108, 1000+ USDT pe bonus | Candidate. Purana Mobius handle nahi |
+| `zento_ex` | 2750 / med 3440 / aaj, “already hold USDT, sell for INR” | WATCH. Views members se upar |
+| `tamilp2pusdt` | 2930 / med 230 / aaj, 1000–1500 USDT sale | Pehle se pata, patla |
+| `zarraazn` | 6570 / med 5840, rate **₹11.5** | Mat lagao |
+| `usdt_buyer_crypto_cr` | 5550 / med **68** | Fake size |
+| `horespay` | 460 | 1000 se chhota |

@@ -844,7 +844,17 @@
     "novapay21": {
       "status": "CANDIDATE",
       "lane": "china_pay",
-      "note": "2026-12-12: 3290 subs, med 1500, posted today, deposit rate 112, top up USDT. Not in any running ad. Best unused live desk from this hunt."
+      "note": "2026-12-16: 3570 subs, med 1330, posted today, USDT top-up rate 112. Still not in the running ad."
+    },
+    "mobiuswallet": {
+      "status": "CANDIDATE",
+      "lane": "china_pay",
+      "note": "2026-12-16: 2570 subs, med 350, posted today. Official USDT price 108, extra 1% above 1000 USDT. Different handle from the old Mobius ads."
+    },
+    "zento_ex": {
+      "status": "WATCH",
+      "lane": "p2p_board",
+      "note": "2026-12-16: 2750 subs, med 3440, posted today. P2P desk asking people who already hold USDT to sell for INR. Views above members, so check for forwards before a big budget."
     },
     "propay_1688": {
       "status": "WATCH",

@@ -1,9 +1,9 @@
 # Ops snapshot — last known live cabinet
 
-**As of:** 2026-12-12 ~14:20 IST. Header **7.63 TON**.  
-`users india apps` **+6** (left 6.00, Active, CPM 1.50, 328 joins). Text nahi chheda.  
-Pehle isi din: `link diwa reach` **+4** (left 4.00, Active). `holders acpay tf bhaarat` **+4** (left 4.00, Active).  
-`quality holders` Active, left 13.58. `8 new china pay` Stopped.  
+**As of:** 2026-12-16 ~20:05 IST. Header **7.63 TON** (12 Dec se nahi hila). Paisa nahi khisaya.  
+**12 Dec refill ke baad joins:** users **+14** (6 TON, phir Stopped, ab 342). ad 41 acpay/tf/bhaarat **+9** (4 TON, Stopped, ab 19). quality holders **+7** (5.64 TON, Active, left **7.94**, ab 246). link diwa **+3** (4 TON, Stopped, ab 88). Search **0**. china apps 10 last 0.76 pe **0** join, ab Stopped.  
+**Abhi budget bacha:** holders **7.94** Active. search sell **4.02**, bulk **2.76**, escrow **2.84** (teeno Active, joins nahi). Baaki Stopped, budget 0.  
+Dest rate aaj: UPI **120** / Bank **117**. Purani ad ka text mat chhedna.  
 **Earlier 12 Dec read:** Header was 21.63.  
 **Live:** `quality holders` Active, CPM 7, left **13.58**, spent 113.42, **239 joins**, CPA 0.47. `linkxwalletnow` + `atgofficiale`. 9 Dec left 16.67 tha, uske baad **3.09** kharch.  
 `users india apps` Active likha hai, budget **0**, spent 91, **328 joins**, CPA **0.28**. 9 Dec left 3.75 tha, woh khatam. Delivery ruk gayi.  
